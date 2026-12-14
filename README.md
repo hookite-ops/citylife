@@ -1,5 +1,9 @@
 # 도시생활 · CITY LIFE — Google Cloud Run 배포
 
+## ▶ [게임 하러 가기](https://citylife-394173969859.asia-northeast3.run.app)
+
+https://citylife-394173969859.asia-northeast3.run.app
+
 이 폴더 그대로 Cloud Run에 올리면 됩니다 (Dockerfile 포함, 포트 8080).
 
 ## Cloud Shell에서 배포 (명령 3줄)
